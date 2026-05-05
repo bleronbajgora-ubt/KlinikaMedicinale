@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/MedixPro.API/MedixPro.API.csproj" />
+    <Project Path="backend/src/MedixPro.Application/MedixPro.Application.csproj" />
+    <Project Path="backend/src/MedixPro.Domain/MedixPro.Domain.csproj" />
+    <Project Path="backend/src/MedixPro.Infrastructure/MedixPro.Infrastructure.csproj" />
+  </Folder>
+</Solution>
